@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --brand: #4f46e5; /* overwritten at runtime from src/config/branding.ts */
+  --brand-soft: color-mix(in srgb, var(--brand) 12%, transparent);
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
